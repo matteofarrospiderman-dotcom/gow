@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "gow-parser"
+version = "0.1.0"
+description = "CLI tool for parsing animation asset binary structures"
+requires-python = ">=3.10"
+
+[project.scripts]
+gow-parser = "gow_parser.cli:main"
